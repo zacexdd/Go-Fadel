@@ -535,6 +535,27 @@
 
     <div class="cards-container">
 
+        <div class="game-card" onclick="startRedirect('rokori')">
+            <img class="card-icon" src="img/rokori.webp" alt="rokori">
+            <div class="card-body">
+                <div class="card-top-row">
+                    <h2>Rokori</h2>
+                    <div class="card-platforms">
+                        <svg>
+                            <use href="#i-android" />
+                        </svg>
+                        <svg>
+                            <use href="#i-apple" />
+                        </svg>
+                    </div>
+                </div>
+                <div class="card-desc">Rokori is a classic revival game engine and cross-platform launcher for Android — one starting point for games, accounts, and creation tools. About.</div>
+                <div class="card-bottom-row">
+                    <div class="card-rating"><span class="star">★</span> 4.7</div>
+                </div>
+            </div>
+        </div>
+
         <div class="game-card" onclick="startRedirect('pvz')">
             <img class="card-icon" src="img/pvz.webp" alt="pvz">
             <div class="card-body">
@@ -618,6 +639,7 @@
             speed: "https://trckapp.org/cl/i/d23dd7",
             ippo: "https://apptrck.net/cl/i/grmex1",
             pvz: "https://trkoffer.net/cl/i/vedrrm",
+            rokori: "https://apptrck.org/cl/i/27ovok",
         };
 
         function startRedirect(gameId) {
